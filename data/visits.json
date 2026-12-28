@@ -1,0 +1,13 @@
+
+[
+  {"id": 1, "customer_id": 1, "technician_id": 1, "time_slot": "09:00-10:00", "appliance": "Refrigerator", "problem_description": "Not cooling", "status": "scheduled"},
+  {"id": 2, "customer_id": 2, "technician_id": 2, "time_slot": "09:00-10:00", "appliance": "Air Conditioner", "problem_description": "Not cooling", "status": "scheduled"},
+  {"id": 3, "customer_id": 3, "technician_id": 3, "time_slot": "10:00-11:00", "appliance": "Washing Machine", "problem_description": "Water leakage", "status": "scheduled"},
+  {"id": 4, "customer_id": 4, "technician_id": 1, "time_slot": "11:00-12:00", "appliance": "Refrigerator", "problem_description": "Unusual noise", "status": "scheduled"},
+  {"id": 5, "customer_id": 5, "technician_id": 2, "time_slot": "11:00-12:00", "appliance": "Air Conditioner", "problem_description": "Poor airflow", "status": "scheduled"},
+  {"id": 6, "customer_id": 6, "technician_id": 3, "time_slot": "12:00-13:00", "appliance": "Microwave", "problem_description": "Not heating", "status": "scheduled"},
+  {"id": 7, "customer_id": 7, "technician_id": 1, "time_slot": "14:00-15:00", "appliance": "Washing Machine", "problem_description": "Drum not spinning", "status": "scheduled"},
+  {"id": 8, "customer_id": 8, "technician_id": 2, "time_slot": "14:00-15:00", "appliance": "Air Conditioner", "problem_description": "Water dripping", "status": "scheduled"},
+  {"id": 9, "customer_id": 9, "technician_id": 3, "time_slot": "15:00-16:00", "appliance": "Washing Machine", "problem_description": "Excessive vibration", "status": "scheduled"},
+  {"id": 10, "customer_id": 10, "technician_id": 1, "time_slot": "16:00-17:00", "appliance": "Refrigerator", "problem_description": "Freezer not working", "status": "scheduled"}
+]

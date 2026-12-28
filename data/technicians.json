@@ -1,0 +1,6 @@
+
+[
+  {"id": 1, "name": "Rajesh Kumar", "phone": "9110000001", "skills": "Refrigerator, Washing Machine"},
+  {"id": 2, "name": "Suresh Yadav", "phone": "9110000002", "skills": "Air Conditioner, Refrigerator"},
+  {"id": 3, "name": "Imran Khan", "phone": "9110000003", "skills": "Washing Machine, Microwave, Air Conditioner"}
+]

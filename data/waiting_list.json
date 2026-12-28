@@ -1,0 +1,7 @@
+
+[
+  {"id": 1, "customer_id": 11, "appliance": "Refrigerator", "problem_description": "Not cooling", "preferred_time": "09:00-10:00", "priority": "normal", "status": "waiting"},
+  {"id": 2, "customer_id": 12, "appliance": "Air Conditioner", "problem_description": "Not starting", "preferred_time": "11:00-12:00", "priority": "normal", "status": "waiting"},
+  {"id": 3, "customer_id": 13, "appliance": "Washing Machine", "problem_description": "Water leakage", "preferred_time": "14:00-15:00", "priority": "high", "status": "waiting"},
+  {"id": 4, "customer_id": 14, "appliance": "Microwave", "problem_description": "Not heating", "preferred_time": "15:00-16:00", "priority": "normal", "status": "waiting"}
+]
